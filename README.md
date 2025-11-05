@@ -1,0 +1,24 @@
+-- A)Create
+-- B)INSERT
+-- C)DROP/DELETE
+-- D)UPDATE
+-- E)ALTER
+-- F)Grouping
+-- G)Joins
+-- H)DATE Functions
+-- I)AND/OR
+-- J)IFNULL
+-- K)Simple Queries (Basic Insights)
+-- L)Subqueries
+-- M)CASE
+-- N)View-Based Questions
+-- O)Common Table Expressions (CTEs)
+-- P)Constraints
+-- Q)Indexing
+-- R)Intermediate Queries (Behavioral Insights)
+-- S)Stored Procedure-Based Questions
+-- T)Function-Based Questions
+-- U)Window Function-Based Questions
+-- V)Behavior and Interaction Insights
+-- W)Trigger-Based Questions
+-- X)Combination Questions
